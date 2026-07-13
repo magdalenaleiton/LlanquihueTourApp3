@@ -1,0 +1,5 @@
+RutaLagos;Lacustre;25000
+VolcanOsorno;Aventura;35000
+FrutillarCultural;Cultural;22000
+MercadoPuertoMontt;Gastronomico;18000
+IslaMaillen;Lacustre;28000
